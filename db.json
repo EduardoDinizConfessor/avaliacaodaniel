@@ -1,0 +1,6 @@
+{
+  "usuario": [
+    { "id": 1, "name": "Eduardo", "email": "edu@example.com", "password": "1234" }
+  ],
+  "cadastro-usuario": []
+}
